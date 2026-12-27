@@ -1,0 +1,6 @@
+[package]
+name = "smooth-layout-kit"
+version = "0.6.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Native Rust island layout and pill profile generator for Smooth v0.6.0"
